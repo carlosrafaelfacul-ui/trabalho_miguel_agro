@@ -1,0 +1,7 @@
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+*.log
+projeto_agro_v3-main/
